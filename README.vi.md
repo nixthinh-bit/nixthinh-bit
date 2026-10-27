@@ -39,6 +39,7 @@ trong suốt hành trình đó.
 - [lark-base-architect](https://github.com/nixthinh-bit/lark-base-architect): yêu cầu bằng lời thường → Lark Base chạy được (phỏng vấn → ERD → build → tài liệu dùng)
 - [gtm-industry-researcher](https://github.com/nixthinh-bit/gtm-industry-researcher): tên ngành → báo cáo ngành có trích nguồn → mapping sang sản phẩm với giả thuyết POC xếp hạng và câu hỏi discovery
 - [first-meeting-prep](https://github.com/nixthinh-bit/first-meeting-prep): tên công ty → brief có trích nguồn, đọc trong năm phút trước buổi họp đầu, kèm câu hỏi discovery và phần sản phẩm khớp viết từ profile sản phẩm của chính bạn
+- [data-processing-project](https://github.com/nixthinh-bit/data-processing-project): thả file Excel định kỳ vào → kết quả đã làm sạch, qua kiểm tra, dòng nào cũng truy được về file gốc; Claude hỏi bạn về dữ liệu rồi tự cấu hình
 
 </td>
 <td width="40%" align="center">

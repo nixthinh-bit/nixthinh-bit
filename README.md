@@ -39,6 +39,7 @@ learned, liked, and done throughout this journey.
 - [lark-base-architect](https://github.com/nixthinh-bit/lark-base-architect): plain-language requirement → live Lark Base (interview → ERD → build → usage doc)
 - [gtm-industry-researcher](https://github.com/nixthinh-bit/gtm-industry-researcher): industry name → source-cited industry report → product mapping with ranked POC hypotheses and discovery questions
 - [first-meeting-prep](https://github.com/nixthinh-bit/first-meeting-prep): company name → source-cited, five-minute brief for a first sales meeting, with discovery questions and product fit written from your own product profile
+- [data-processing-project](https://github.com/nixthinh-bit/data-processing-project): drop in a recurring Excel file → a cleaned, checked result where every row traces back to the source; Claude asks about your data and sets it up
 
 </td>
 <td width="40%" align="center">
