@@ -1,10 +1,4 @@
-<table>
-<tr>
-<td width="40%" align="center">
-<img src="assets/wright-phosphorus-1771.jpg" width="100%" alt="The Alchemist Discovering Phosphorus - Joseph Wright of Derby (1771)"><br>
-<sub><i>The Alchemist Discovering Phosphorus<br>Joseph Wright of Derby (1771)</i></sub>
-</td>
-<td width="60%" align="center">
+<div align="center">
 
 ### Hi, I'm Thinh 👋
 Customer Success · Human-led AI CSM · Learner
@@ -20,11 +14,13 @@ learned, liked, and done throughout this journey.
 
 📫 Contact me — [LinkedIn](https://www.linkedin.com/in/thinhlk41/) · [Email](mailto:kimthinh.41@gmail.com)
 
-</td>
-</tr>
-</table>
+</div>
 
 ### 🛠️ The things I have built:
+
+<table>
+<tr>
+<td width="60%" align="left" valign="top">
 
 **For customer success:**
 - [customer-success-101](https://github.com/nixthinh-bit/customer-success-101): a practitioner's guide to CS concepts, metrics, and vocabulary, with a full ebook
@@ -36,6 +32,14 @@ learned, liked, and done throughout this journey.
 - [gtm-industry-researcher](https://github.com/nixthinh-bit/gtm-industry-researcher): industry name → source-cited industry report → product mapping with ranked POC hypotheses and discovery questions
 - [first-meeting-prep](https://github.com/nixthinh-bit/first-meeting-prep): company name → source-cited, five-minute brief for a first sales meeting, with discovery questions and product fit written from your own product profile
 - [data-processing-project](https://github.com/nixthinh-bit/data-processing-project): drop in a recurring Excel file → a cleaned, checked result where every row traces back to the source; Claude asks about your data and sets it up
+
+</td>
+<td width="40%" align="center">
+<img src="assets/wright-phosphorus-1771.jpg" width="100%" alt="The Alchemist Discovering Phosphorus - Joseph Wright of Derby (1771)"><br>
+<sub><i>The Alchemist Discovering Phosphorus<br>Joseph Wright of Derby (1771)</i></sub>
+</td>
+</tr>
+</table>
 
 ---
 

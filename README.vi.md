@@ -1,10 +1,4 @@
-<table>
-<tr>
-<td width="40%" align="center">
-<img src="assets/wright-phosphorus-1771.jpg" width="100%" alt="The Alchemist Discovering Phosphorus - Joseph Wright of Derby (1771)"><br>
-<sub><i>The Alchemist Discovering Phosphorus<br>Joseph Wright of Derby (1771)</i></sub>
-</td>
-<td width="60%" align="center">
+<div align="center">
 
 ### Chào mọi người, mình là Thinh 👋
 Customer Success · Human-led AI CSM · Learner
@@ -20,11 +14,13 @@ trong suốt hành trình đó.
 
 📫 Liên hệ — [LinkedIn](https://www.linkedin.com/in/thinhlk41/) · [Email](mailto:kimthinh.41@gmail.com)
 
-</td>
-</tr>
-</table>
+</div>
 
 ### 🛠️ Những thứ mình đã xây:
+
+<table>
+<tr>
+<td width="60%" align="left" valign="top">
 
 **Cho Customer Success:**
 - [customer-success-101](https://github.com/nixthinh-bit/customer-success-101): cẩm nang thực hành về khái niệm, chỉ số và thuật ngữ nghề CS, kèm ebook đầy đủ
@@ -36,6 +32,14 @@ trong suốt hành trình đó.
 - [gtm-industry-researcher](https://github.com/nixthinh-bit/gtm-industry-researcher): tên ngành → báo cáo ngành có trích nguồn → mapping sang sản phẩm với giả thuyết POC xếp hạng và câu hỏi discovery
 - [first-meeting-prep](https://github.com/nixthinh-bit/first-meeting-prep): tên công ty → brief có trích nguồn, đọc trong năm phút trước buổi họp đầu, kèm câu hỏi discovery và phần sản phẩm khớp viết từ profile sản phẩm của chính bạn
 - [data-processing-project](https://github.com/nixthinh-bit/data-processing-project): thả file Excel định kỳ vào → kết quả đã làm sạch, qua kiểm tra, dòng nào cũng truy được về file gốc; Claude hỏi bạn về dữ liệu rồi tự cấu hình
+
+</td>
+<td width="40%" align="center">
+<img src="assets/wright-phosphorus-1771.jpg" width="100%" alt="The Alchemist Discovering Phosphorus - Joseph Wright of Derby (1771)"><br>
+<sub><i>The Alchemist Discovering Phosphorus<br>Joseph Wright of Derby (1771)</i></sub>
+</td>
+</tr>
+</table>
 
 ---
 
