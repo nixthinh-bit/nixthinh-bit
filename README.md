@@ -1,10 +1,4 @@
-<table>
-<tr>
-<td width="40%" align="center">
-<img src="assets/wright-orrery-1766.jpg" width="100%" alt="A Philosopher Lecturing on the Orrery - Joseph Wright of Derby (1766)"><br>
-<sub><i>A Philosopher Lecturing on the Orrery<br>Joseph Wright of Derby (1766)</i></sub>
-</td>
-<td width="60%" align="center">
+<div align="center">
 
 ### Hi, I'm Thinh 👋
 Customer Success · Human-led AI CSM · Learner
@@ -20,9 +14,7 @@ learned, liked, and done throughout this journey.
 
 📫 Contact me — [LinkedIn](https://www.linkedin.com/in/thinhlk41/) · [Email](mailto:kimthinh.41@gmail.com)
 
-</td>
-</tr>
-</table>
+</div>
 
 ### 🛠️ The things I have built:
 
@@ -43,21 +35,13 @@ learned, liked, and done throughout this journey.
 
 </td>
 <td width="40%" align="center">
-<img src="assets/wright-air-pump-1768.jpg" width="100%" alt="An Experiment on a Bird in an Air Pump - Joseph Wright of Derby (1768)"><br>
-<sub><i>An Experiment on a Bird in an Air Pump<br>Joseph Wright of Derby (1768)</i></sub>
+<img src="assets/wright-phosphorus-1771.jpg" width="100%" alt="The Alchemist Discovering Phosphorus - Joseph Wright of Derby (1771)"><br>
+<sub><i>The Alchemist Discovering Phosphorus<br>Joseph Wright of Derby (1771)</i></sub>
 </td>
 </tr>
 </table>
 
 ---
-
-<table>
-<tr>
-<td width="40%" align="center">
-<img src="assets/wright-phosphorus-1771.jpg" width="100%" alt="The Alchemist Discovering Phosphorus - Joseph Wright of Derby (1771)"><br>
-<sub><i>The Alchemist Discovering Phosphorus<br>Joseph Wright of Derby (1771)</i></sub>
-</td>
-<td width="60%">
 
 **For Lark's end users:**
 - [lark-vn-library](https://nixthinh-bit.github.io/lark-vn-library/): a one-page index of Lark enablement docs for Vietnamese partners and customers
@@ -67,28 +51,12 @@ learned, liked, and done throughout this journey.
 - [lark-anyBase-report](https://github.com/nixthinh-bit/lark-anyBase-report): reads any Lark Base, asks your KPIs, returns an insight report as a Doc or message
 - [lark-Baseview-helper](https://github.com/nixthinh-bit/lark-Baseview-helper): builds a custom Base "Data Table View" extension from an existing Base
 
-</td>
-</tr>
-</table>
-
 ---
 
 ### ❤️ Things I found really cool:
 
-<table>
-<tr>
-<td width="60%" align="left" valign="top">
-
 - [beautiful-html-templates](https://github.com/zarazhangrui/beautiful-html-templates): A library of HTML slide templates
 - [Taste Skill](https://github.com/Leonxlnx/taste-skill): open-source design taste for AI coding agents.
 - [claude-howto](https://github.com/luongnv89/claude-howto): a visual, module-by-module tutorial for Claude Code, with templates and copy-paste configs from basics to agent orchestration
-
-</td>
-<td width="40%" align="center">
-<img src="assets/wright-blacksmiths-shop-1771.jpg" width="100%" alt="The Blacksmith's Shop - Joseph Wright of Derby (1771)"><br>
-<sub><i>The Blacksmith's Shop<br>Joseph Wright of Derby (1771)</i></sub>
-</td>
-</tr>
-</table>
 
 ---

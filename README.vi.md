@@ -1,10 +1,4 @@
-<table>
-<tr>
-<td width="40%" align="center">
-<img src="assets/wright-orrery-1766.jpg" width="100%" alt="A Philosopher Lecturing on the Orrery - Joseph Wright of Derby (1766)"><br>
-<sub><i>A Philosopher Lecturing on the Orrery<br>Joseph Wright of Derby (1766)</i></sub>
-</td>
-<td width="60%" align="center">
+<div align="center">
 
 ### Chào mọi người, mình là Thinh 👋
 Customer Success · Human-led AI CSM · Learner
@@ -20,9 +14,7 @@ trong suốt hành trình đó.
 
 📫 Liên hệ — [LinkedIn](https://www.linkedin.com/in/thinhlk41/) · [Email](mailto:kimthinh.41@gmail.com)
 
-</td>
-</tr>
-</table>
+</div>
 
 ### 🛠️ Những thứ mình đã xây:
 
@@ -43,21 +35,13 @@ trong suốt hành trình đó.
 
 </td>
 <td width="40%" align="center">
-<img src="assets/wright-air-pump-1768.jpg" width="100%" alt="An Experiment on a Bird in an Air Pump - Joseph Wright of Derby (1768)"><br>
-<sub><i>An Experiment on a Bird in an Air Pump<br>Joseph Wright of Derby (1768)</i></sub>
+<img src="assets/wright-phosphorus-1771.jpg" width="100%" alt="The Alchemist Discovering Phosphorus - Joseph Wright of Derby (1771)"><br>
+<sub><i>The Alchemist Discovering Phosphorus<br>Joseph Wright of Derby (1771)</i></sub>
 </td>
 </tr>
 </table>
 
 ---
-
-<table>
-<tr>
-<td width="40%" align="center">
-<img src="assets/wright-phosphorus-1771.jpg" width="100%" alt="The Alchemist Discovering Phosphorus - Joseph Wright of Derby (1771)"><br>
-<sub><i>The Alchemist Discovering Phosphorus<br>Joseph Wright of Derby (1771)</i></sub>
-</td>
-<td width="60%">
 
 **Cho người dùng Lark:**
 - [lark-vn-library](https://nixthinh-bit.github.io/lark-vn-library/): trang mục lục tài liệu Lark tiếng Việt cho đối tác và khách hàng
@@ -67,28 +51,12 @@ trong suốt hành trình đó.
 - [lark-anyBase-report](https://github.com/nixthinh-bit/lark-anyBase-report): đọc bất kỳ Lark Base, hỏi KPI của bạn, trả về báo cáo insight dạng Doc hoặc tin nhắn
 - [lark-Baseview-helper](https://github.com/nixthinh-bit/lark-Baseview-helper): dựng extension "Data Table View" tuỳ chỉnh từ một Base có sẵn
 
-</td>
-</tr>
-</table>
-
 ---
 
 ### ❤️ Những thứ mình thấy hay:
 
-<table>
-<tr>
-<td width="60%" align="left" valign="top">
-
 - [beautiful-html-templates](https://github.com/zarazhangrui/beautiful-html-templates): thư viện mẫu slide HTML
 - [Taste Skill](https://github.com/Leonxlnx/taste-skill): gu thiết kế mã nguồn mở cho AI coding agent.
 - [claude-howto](https://github.com/luongnv89/claude-howto): hướng dẫn Claude Code trực quan theo từng mô-đun, kèm template và config copy-paste từ cơ bản đến điều phối agent
-
-</td>
-<td width="40%" align="center">
-<img src="assets/wright-blacksmiths-shop-1771.jpg" width="100%" alt="The Blacksmith's Shop - Joseph Wright of Derby (1771)"><br>
-<sub><i>The Blacksmith's Shop<br>Joseph Wright of Derby (1771)</i></sub>
-</td>
-</tr>
-</table>
 
 ---
