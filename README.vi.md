@@ -45,7 +45,7 @@ trong suốt hành trình đó.
 ---
 
 **Cho người dùng Lark:**
-- [lark-vn-library](https://nixthinh-bit.github.io/lark-vn-library/): Tài liệu hướng dẫn Lark và Dola AI cho người Việt, gom về một trang
+- [lark-dola-library](https://nixthinh-bit.github.io/lark-vn-library/): Tài liệu hướng dẫn Lark và Dola AI cho người Việt, gom về một trang
 - [lark-base-templates](https://github.com/nixthinh-bit/lark-base-templates): Mẫu Lark Base làm sẵn, sao chép về là dùng
 - [lark-cli-onboarding](https://github.com/nixthinh-bit/lark-cli-onboarding): Kết nối Claude với Lark để nhờ Claude xử lý lịch, mail, tài liệu và Base
 - [lark-bridge-onboarding](https://github.com/nixthinh-bit/lark-bridge-onboarding): Nhắn tin trong Lark, kể cả trên điện thoại, để điều khiển Claude Code trên máy tính của bạn

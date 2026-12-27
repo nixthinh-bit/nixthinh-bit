@@ -45,7 +45,7 @@ learned, liked, and done throughout this journey.
 ---
 
 **For Lark's end users:**
-- [lark-vn-library](https://nixthinh-bit.github.io/lark-vn-library/): Lark and Dola AI guides for users in Vietnam, all on one page
+- [lark-dola-library](https://nixthinh-bit.github.io/lark-vn-library/): Lark and Dola AI guides for users in Vietnam, all on one page
 - [lark-base-templates](https://github.com/nixthinh-bit/lark-base-templates): Ready-made Lark Base templates to copy and use
 - [lark-cli-onboarding](https://github.com/nixthinh-bit/lark-cli-onboarding): Connect Claude to Lark so it can handle your calendar, mail, docs and Base
 - [lark-bridge-onboarding](https://github.com/nixthinh-bit/lark-bridge-onboarding): Message Claude Code on your computer from Lark, even from your phone
