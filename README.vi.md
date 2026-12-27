@@ -23,15 +23,16 @@ trong suốt hành trình đó.
 <td width="60%" align="left" valign="top">
 
 **Cho Customer Success:**
-- [customer-success-101](https://github.com/nixthinh-bit/customer-success-101): cẩm nang thực hành về khái niệm, chỉ số và thuật ngữ nghề CS, kèm ebook đầy đủ
-- [csm-beyond-features](https://github.com/nixthinh-bit/csm-beyond-features): mentor AI di động dạy nền tảng CS, chỉ số và lộ trình nghề nghiệp qua hỏi-đáp dẫn dắt
+- [customer-success-101](https://github.com/nixthinh-bit/customer-success-101): Ebook nhập môn nghề CS: khái niệm, chỉ số và lộ trình nghề nghiệp
+- [csm-beyond-features](https://github.com/nixthinh-bit/csm-beyond-features): Prompt biến Claude, ChatGPT hoặc Poe thành mentor dạy bạn nghề CS
+- [customer-success-hub](https://github.com/nixthinh-bit/customer-success-hub): Mẫu Lark Base để CSM theo dõi sức khỏe khách hàng, tái ký và doanh thu
 
 **Cho đội GTM:**
-- [zoom-demo-video](https://github.com/nixthinh-bit/zoom-demo-video): công cụ một file HTML chạy trên trình duyệt, zoom Ken Burns kiểu CapCut và làm nổi bật các phần chính khi quay video demo
-- [lark-base-architect](https://github.com/nixthinh-bit/lark-base-architect): yêu cầu bằng lời thường → Lark Base chạy được (phỏng vấn → ERD → build → tài liệu dùng)
-- [gtm-industry-researcher](https://github.com/nixthinh-bit/gtm-industry-researcher): tên ngành → báo cáo ngành có trích nguồn → mapping sang sản phẩm với giả thuyết POC xếp hạng và câu hỏi discovery
-- [first-meeting-prep](https://github.com/nixthinh-bit/first-meeting-prep): tên công ty → brief có trích nguồn, đọc trong năm phút trước buổi họp đầu, kèm câu hỏi discovery và phần sản phẩm khớp viết từ profile sản phẩm của chính bạn
-- [data-processing-project](https://github.com/nixthinh-bit/data-processing-project): thả file Excel định kỳ vào → kết quả đã làm sạch, qua kiểm tra, dòng nào cũng truy được về file gốc; Claude hỏi bạn về dữ liệu rồi tự cấu hình
+- [zoom-demo-video](https://github.com/nixthinh-bit/zoom-demo-video): Thêm hiệu ứng zoom vào video demo ngay trên trình duyệt, không cần cài đặt
+- [lark-base-architect](https://github.com/nixthinh-bit/lark-base-architect): Mô tả công việc bằng lời thường, Claude thiết kế và dựng Lark Base cho bạn
+- [gtm-industry-researcher](https://github.com/nixthinh-bit/gtm-industry-researcher): Tìm hiểu nhanh một ngành trước khi bán: báo cáo có nguồn và câu hỏi nên hỏi khách
+- [first-meeting-prep](https://github.com/nixthinh-bit/first-meeting-prep): Nhập tên công ty, nhận bản tóm tắt đọc 5 phút trước buổi gặp đầu tiên
+- [data-processing-project](https://github.com/nixthinh-bit/data-processing-project): Tự động làm sạch và kiểm tra file Excel bạn nhận hằng tuần, hằng tháng
 
 </td>
 <td width="40%" align="center">
@@ -44,12 +45,12 @@ trong suốt hành trình đó.
 ---
 
 **Cho người dùng Lark:**
-- [lark-vn-library](https://nixthinh-bit.github.io/lark-vn-library/): trang mục lục tài liệu Lark tiếng Việt cho đối tác và khách hàng
-- [lark-base-templates](https://github.com/nixthinh-bit/lark-base-templates): bộ mẫu Lark Base bấm là nhân bản được, ngày càng nhiều, mỗi mẫu có link copy tiếng Anh và tiếng Việt
-- [lark-cli-onboarding](https://github.com/nixthinh-bit/lark-cli-onboarding): một link, một lệnh → lark-cli + skill + tự refresh token trong Claude Code
-- [lark-bridge-onboarding](https://github.com/nixthinh-bit/lark-bridge-onboarding): cài không cần biết code cho bot Lark nối tới Claude Code / Codex CLI chạy local
-- [lark-anyBase-report](https://github.com/nixthinh-bit/lark-anyBase-report): đọc bất kỳ Lark Base, hỏi KPI của bạn, trả về báo cáo insight dạng Doc hoặc tin nhắn
-- [lark-Baseview-helper](https://github.com/nixthinh-bit/lark-Baseview-helper): dựng extension "Data Table View" tuỳ chỉnh từ một Base có sẵn
+- [lark-dola-library](https://nixthinh-bit.github.io/lark-vn-library/): Tài liệu hướng dẫn Lark và Dola AI cho người Việt, gom về một trang
+- [lark-base-templates](https://github.com/nixthinh-bit/lark-base-templates): Mẫu Lark Base làm sẵn, sao chép về là dùng
+- [lark-cli-onboarding](https://github.com/nixthinh-bit/lark-cli-onboarding): Kết nối Claude với Lark để nhờ Claude xử lý lịch, mail, tài liệu và Base
+- [lark-bridge-onboarding](https://github.com/nixthinh-bit/lark-bridge-onboarding): Nhắn tin trong Lark, kể cả trên điện thoại, để điều khiển Claude Code trên máy tính của bạn
+- [lark-anyBase-report](https://github.com/nixthinh-bit/lark-anyBase-report): Biến một Lark Base bất kỳ thành báo cáo theo đúng KPI bạn quan tâm
+- [lark-Baseview-helper](https://github.com/nixthinh-bit/lark-Baseview-helper): Tạo giao diện riêng cho Lark Base, như form nhập hay màn hình so sánh
 
 ---
 
