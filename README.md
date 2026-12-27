@@ -23,15 +23,16 @@ learned, liked, and done throughout this journey.
 <td width="60%" align="left" valign="top">
 
 **For customer success:**
-- [customer-success-101](https://github.com/nixthinh-bit/customer-success-101): a practitioner's guide to CS concepts, metrics, and vocabulary, with a full ebook
-- [csm-beyond-features](https://github.com/nixthinh-bit/csm-beyond-features): a portable AI mentor prompt that teaches CS fundamentals, metrics, and career path through guided Q&A
+- [customer-success-101](https://github.com/nixthinh-bit/customer-success-101): A beginner-friendly ebook on Customer Success: key concepts, metrics and career path
+- [csm-beyond-features](https://github.com/nixthinh-bit/csm-beyond-features): A prompt that turns Claude, ChatGPT or Poe into your personal CS mentor
+- [customer-success-hub](https://github.com/nixthinh-bit/customer-success-hub): A Lark Base template for CSMs to track customer health, renewals and revenue
 
 **For GTM team:**
-- [zoom-demo-video](https://github.com/nixthinh-bit/zoom-demo-video): single-file browser tool for CapCut-style Ken Burns zoom and highlighting the key parts while recording a demo video
-- [lark-base-architect](https://github.com/nixthinh-bit/lark-base-architect): plain-language requirement → live Lark Base (interview → ERD → build → usage doc)
-- [gtm-industry-researcher](https://github.com/nixthinh-bit/gtm-industry-researcher): industry name → source-cited industry report → product mapping with ranked POC hypotheses and discovery questions
-- [first-meeting-prep](https://github.com/nixthinh-bit/first-meeting-prep): company name → source-cited, five-minute brief for a first sales meeting, with discovery questions and product fit written from your own product profile
-- [data-processing-project](https://github.com/nixthinh-bit/data-processing-project): drop in a recurring Excel file → a cleaned, checked result where every row traces back to the source; Claude asks about your data and sets it up
+- [zoom-demo-video](https://github.com/nixthinh-bit/zoom-demo-video): Add zoom effects to your demo videos in the browser, nothing to install
+- [lark-base-architect](https://github.com/nixthinh-bit/lark-base-architect): Describe your work in plain words and Claude designs and builds the Lark Base for you
+- [gtm-industry-researcher](https://github.com/nixthinh-bit/gtm-industry-researcher): Learn an industry before you sell to it: a sourced report plus questions to ask customers
+- [first-meeting-prep](https://github.com/nixthinh-bit/first-meeting-prep): Enter a company name, get a five-minute brief for your first sales meeting
+- [data-processing-project](https://github.com/nixthinh-bit/data-processing-project): Automatically clean and check the Excel files you receive every week or month
 
 </td>
 <td width="40%" align="center">
@@ -44,12 +45,12 @@ learned, liked, and done throughout this journey.
 ---
 
 **For Lark's end users:**
-- [lark-vn-library](https://nixthinh-bit.github.io/lark-vn-library/): a one-page index of Lark enablement docs for Vietnamese partners and customers
-- [lark-base-templates](https://github.com/nixthinh-bit/lark-base-templates): a growing collection of duplicate-able Lark Base templates, both EN/VN
-- [lark-cli-onboarding](https://github.com/nixthinh-bit/lark-cli-onboarding): one link, one command → lark-cli + skills + token auto-refresh in Claude Code
-- [lark-bridge-onboarding](https://github.com/nixthinh-bit/lark-bridge-onboarding): no-code setup for a Lark chatbot bridged to a local Claude Code / Codex CLI
-- [lark-anyBase-report](https://github.com/nixthinh-bit/lark-anyBase-report): reads any Lark Base, asks your KPIs, returns an insight report as a Doc or message
-- [lark-Baseview-helper](https://github.com/nixthinh-bit/lark-Baseview-helper): builds a custom Base "Data Table View" extension from an existing Base
+- [lark-vn-library](https://nixthinh-bit.github.io/lark-vn-library/): Lark and Dola AI guides for users in Vietnam, all on one page
+- [lark-base-templates](https://github.com/nixthinh-bit/lark-base-templates): Ready-made Lark Base templates to copy and use
+- [lark-cli-onboarding](https://github.com/nixthinh-bit/lark-cli-onboarding): Connect Claude to Lark so it can handle your calendar, mail, docs and Base
+- [lark-bridge-onboarding](https://github.com/nixthinh-bit/lark-bridge-onboarding): Message Claude Code on your computer from Lark, even from your phone
+- [lark-anyBase-report](https://github.com/nixthinh-bit/lark-anyBase-report): Turn any Lark Base into a report on the KPIs you care about
+- [lark-Baseview-helper](https://github.com/nixthinh-bit/lark-Baseview-helper): Build custom screens for a Lark Base, such as entry forms or comparison views
 
 ---
 
