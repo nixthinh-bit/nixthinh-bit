@@ -5,10 +5,7 @@ Customer Success · Human-led AI CSM · Learner
 
 🇬🇧 [English](README.md) · 🇻🇳 **Tiếng Việt**
 
-Mình làm Customer Success, và là người thích tò mò, ham học cái mới. Với các ứng dụng AI, nguyên
-tắc làm việc hiện tại của mình là con người vẫn là người dẫn dắt chính, còn AI khuếch đại năng lực
-và thúc đẩy hiệu quả. Trang GitHub này là nơi mình chia sẻ những điều đã học, đã thích, đã làm
-trong suốt hành trình đó.
+Xin chào! Tôi làm Customer Success, thích học hỏi và chia sẻ những thứ khách hàng và đối tác có thể áp dụng ngay. Với AI, nguyên tắc của tôi là con người giữ vai trò chủ đạo, AI khuếch đại năng lực và hiệu quả làm việc. GitHub này lưu lại những gì tôi đã học, thử nghiệm và thực hiện trong hành trình đó.
 
 ✍️ Blog cá nhân — [Beyond Features](https://thinhle1.sg.larksuite.com/app/JmQMbi5MsakZaisFNU6l248ugBd?pageId=pgeCryHXZxtoxnXi)
 
