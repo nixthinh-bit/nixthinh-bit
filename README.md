@@ -5,10 +5,7 @@ Customer Success · Human-led AI CSM · Learner
 
 🇬🇧 **English** · 🇻🇳 [Tiếng Việt](README.vi.md)
 
-Hello, I work in Customer Success and am a curious person who loves learning new things. With
-AI applications, my current work principle is that humans remain the primary drivers while AI
-amplifies capabilities and boosts human efficiency. This GitHub is where I share what I've
-learned, liked, and done throughout this journey.
+Hello, I’m in Customer Success, always learning and sharing actionable takeaways for partners and customers. On AI: humans stay in the lead, while AI boosts capability and efficiency — this GitHub holds what I’ve learned, liked, and done.
 
 ✍️ My personal blog — [Beyond Features](https://thinhle1.sg.larksuite.com/app/JmQMbi5MsakZaisFNU6l248ugBd?pageId=pgeCryHXZxtoxnXi)
 
